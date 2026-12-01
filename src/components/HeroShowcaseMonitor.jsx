@@ -33,11 +33,10 @@ export default function HeroShowcaseMonitor() {
                   key={id}
                   type="button"
                   onClick={() => setTab(id)}
-                  className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-medium transition ${
-                    active
-                      ? 'bg-accent text-white shadow-sm'
-                      : 'text-white/65 hover:text-white'
-                  }`}
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-medium transition ${active
+                    ? 'bg-accent text-white shadow-sm'
+                    : 'text-white/65 hover:text-white'
+                    }`}
                 >
                   <Icon size={12} />
                   <span>{label}</span>
