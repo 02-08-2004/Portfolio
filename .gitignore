@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+.netlify/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Legacy template media (excluded from git push)
+public/Lakshmi_Pravallika_Kattamuri_Resume.pdf
+public/media/about.mp4
+public/media/ai-native-crm.png
+public/media/codebase-time-machine.jpg
+public/media/hero-intro.mp4
+public/media/hero-poster.jpg
+public/media/hero.mp4
+public/media/house-bidding.jpg
+public/media/id-photo.jpg
+public/media/id-portrait.jpg
+public/media/portrait.jpg
+public/media/portrait.png
+public/media/safepath.jpg
+public/media/safetyeye-ai.jpg
+public/media/safetyeye-ai.png
